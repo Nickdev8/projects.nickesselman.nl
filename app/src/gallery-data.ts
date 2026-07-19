@@ -3,28 +3,16 @@ export type ProjectLink = {
 	href: string;
 };
 
-export type Project = {
+export type ProjectCard = {
 	title: string;
 	status: string;
 	track: string;
 	summary: string;
 	stack: string[];
 	links: ProjectLink[];
-	accent: string;
 };
 
-export type BuildMode = {
-	title: string;
-	description: string;
-	points: string[];
-};
-
-export type LabNote = {
-	title: string;
-	note: string;
-};
-
-export const featuredProjects: Project[] = [
+export const projects: ProjectCard[] = [
 	{
 		title: 'PartyVR',
 		status: 'Active prototype',
@@ -32,8 +20,7 @@ export const featuredProjects: Project[] = [
 		summary:
 			'Room-scale party game platform with server authority, spectator screens, and short LAN rounds built to be loud, funny, and readable.',
 		stack: ['Godot', 'OpenXR', 'LAN multiplayer', 'Spectator mode'],
-		links: [{ label: 'Repo', href: 'https://github.com/Nickdev8/PartyVR' }],
-		accent: '#7dff9c'
+		links: [{ label: 'Repo', href: 'https://github.com/Nickdev8/PartyVR' }]
 	},
 	{
 		title: 'F#CK DOOMSCROLLING',
@@ -42,8 +29,7 @@ export const featuredProjects: Project[] = [
 		summary:
 			'Android app that watches for Reels, Spotlight, and TikTok through accessibility hooks and kicks you out before the endless scroll wins.',
 		stack: ['Kotlin', 'Android', 'Accessibility', 'Behavior tooling'],
-		links: [{ label: 'Repo', href: 'https://github.com/Nickdev8/F-CKDOOMSCROLLING' }],
-		accent: '#52f57f'
+		links: [{ label: 'Repo', href: 'https://github.com/Nickdev8/F-CKDOOMSCROLLING' }]
 	},
 	{
 		title: 'LedScreen',
@@ -55,8 +41,7 @@ export const featuredProjects: Project[] = [
 		links: [
 			{ label: 'Repo', href: 'https://github.com/Nickdev8/LedScreen' },
 			{ label: 'BOM', href: 'https://cdn.nickesselman.nl/ledpanel/ibom.html' }
-		],
-		accent: '#98ff78'
+		]
 	},
 	{
 		title: 'Blipstorm',
@@ -68,8 +53,7 @@ export const featuredProjects: Project[] = [
 		links: [
 			{ label: 'Live', href: 'https://nickdev8.github.io/' },
 			{ label: 'Repo', href: 'https://github.com/Nickdev8/islandblimp' }
-		],
-		accent: '#69ffb2'
+		]
 	},
 	{
 		title: 'PAO',
@@ -78,8 +62,7 @@ export const featuredProjects: Project[] = [
 		summary:
 			'Real-world betrayal game where eliminations happen by snapping a selfie with your target hidden in the background.',
 		stack: ['Expo', 'Mobile', 'Social design', 'Hack Club'],
-		links: [{ label: 'Repo', href: 'https://github.com/AleksanderGPL/pao' }],
-		accent: '#7affc0'
+		links: [{ label: 'Repo', href: 'https://github.com/AleksanderGPL/pao' }]
 	},
 	{
 		title: 'Hackpad',
@@ -88,8 +71,7 @@ export const featuredProjects: Project[] = [
 		summary:
 			'Custom 4x4 macropad with my own PCB, case, firmware, and a fast hardware sprint from layout to real switches.',
 		stack: ['KiCad', 'RP2040', 'Firmware', '3D case'],
-		links: [{ label: 'Repo', href: 'https://github.com/Nickdev8/macropad' }],
-		accent: '#a8ff8b'
+		links: [{ label: 'Repo', href: 'https://github.com/Nickdev8/macropad' }]
 	},
 	{
 		title: 'TryTerminal',
@@ -98,8 +80,7 @@ export const featuredProjects: Project[] = [
 		summary:
 			'Browser terminal for safely demoing a selected set of CLI tools without handing someone the keys to a real shell.',
 		stack: ['Node', 'Web app', 'CLI sandbox', 'Hack Club'],
-		links: [{ label: 'Repo', href: 'https://github.com/Nickdev8/TryTerminal' }],
-		accent: '#72ffc7'
+		links: [{ label: 'Repo', href: 'https://github.com/Nickdev8/TryTerminal' }]
 	},
 	{
 		title: 'Monkey Swing',
@@ -108,38 +89,6 @@ export const featuredProjects: Project[] = [
 		summary:
 			'My early Unity and C# game where repeated faceplants finally taught me how to finish and ship a small thing.',
 		stack: ['Unity', 'C#', 'Itch.io', '2D game'],
-		links: [{ label: 'Play', href: 'https://nikkcc.itch.io/ms' }],
-		accent: '#8eff72'
+		links: [{ label: 'Play', href: 'https://nikkcc.itch.io/ms' }]
 	}
 ];
-
-export const buildModes: BuildMode[] = [
-	{
-		title: 'Games first',
-		description:
-			'I keep returning to playable systems: party chaos, jam prototypes, browser experiments, and anything that can become a good story in one round.',
-		points: ['Fast gameplay loops', 'Readable multiplayer moments', 'Small builds that actually ship']
-	},
-	{
-		title: 'Hardware when it gets physical',
-		description:
-			'PCBs, LED boards, and weird little devices usually start because I want a real object in my hands, not just another repo.',
-		points: ['Own boards and firmware', 'Hack Club hardware sprints', 'Designed to be used, not framed']
-	},
-	{
-		title: 'Useful weird tools',
-		description:
-			'Some projects are just there because the problem is funny enough or annoying enough that building the tool feels obvious.',
-		points: ['Phone behavior blockers', 'Safe terminal demos', 'Quick web utilities with personality']
-	}
-];
-
-export const labNotes: LabNote[] = [
-	{ title: 'Undercity E-ink Lanyard', note: 'event wearable' },
-	{ title: 'Rollercoaster', note: 'drawing game demo' },
-	{ title: 'Peggle Shiba', note: 'physics experiment' },
-	{ title: 'Co-op Puzzle Game', note: 'multiplayer prototype' },
-	{ title: 'Nickdev8.github.io', note: 'web game shelf' },
-	{ title: 'Highwar', note: 'older Hack Club build' }
-];
-
